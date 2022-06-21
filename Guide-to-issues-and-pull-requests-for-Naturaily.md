@@ -27,7 +27,7 @@ We want to fix these before launch but can probably launch without them fixed.
 ## Low priority = post launch
 
 7. [Low priority for both](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+low+%F0%9F%8F%9D%22+label%3A%22LLC+%F0%9F%A4%9D%22+label%3A%22labs+%F0%9F%94%AD%22+-label%3A%22owner%3A+Quansight%22+). -label:"owner: Quansight" label:"priority: low 🏝" label:"LLC 🤝" label:"labs 🔭" 
-8. [Low priority for either](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+low+%F0%9F%8F%9D%22+label%3A%22owner%3A+Naturaily%22+). -label:"owner: Quansight" label:"priority: low 🏝" 
+8. [Low priority for either](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+low+%F0%9F%8F%9D%22+-label%3A%22owner%3A+Quansight%22+). -label:"owner: Quansight" label:"priority: low 🏝" 
 
 The same hierarchy applies for Quansight team. The only difference is the `owner:` label.
 
