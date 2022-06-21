@@ -6,7 +6,7 @@ Target website launch date: July 8.
 * All **pull requests** in the repo need to be reviewed by Naturaily. This is to help guide the development team at Quansight.
 * Issues that Naturaily is responsible for are labeled as `owner: naturaily`.
 * Issues that Quansight plans to handle are labeled as `owner: quansight`.
-* Issues where ownership is not yet decided have **neither** `owner: ...` label.
+* Issues where ownership is not yet attributed have **neither** `owner: ...` label.
 
 All issue ownership is **nonfinal** pending discussion/negotiation between Quansight and Naturaily.
 
