@@ -2,11 +2,17 @@ Date: June 20, 2022. This page is applicable until early July 2022.
 
 Target website launch date: July 8.
 
-* All **issues** are in the repo, whether they are Consulting or Labs, whether they are for Naturaily or Quansight.
+* All **issues** are in the repo, whether they are Consulting or Labs, and whether they are owned by Naturaily or Quansight.
 * All **pull requests** in the repo need to be reviewed by Naturaily. This is to help guide the development team at Quansight.
-* Issues that Quansight believes Naturaily is responsible for are labeled as `owner:naturaily`.
+* Issues that Naturaily is responsible for are labeled as `owner: naturaily`.
+* Issues that Quansight plans to handle are labeled as `owner: quansight`.
+* Issues where ownership is not yet decided have **neither** `owner: ...` label.
 
-There is a hierarchy of priorities for these issues, as follows, for Naturaily:
+All issue ownership is **nonfinal** pending discussion/negotiation between Quansight and Naturaily.
+
+There is a hierarchy of priorities for these issues, as follows, for issues that either (i) have undecided ownership or (ii) are currently owned by Naturaily. Within each priority level (blocker/high/medium/low), issues applying to **both** the LLC and Labs sites take priority over issues relevant only to one site.
+
+Note: Issues claimed by Quansight are excluded from the below searches, to simplify Quansight/Naturaily discussion.
 
 ## Launch blockers 
 
