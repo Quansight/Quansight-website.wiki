@@ -22,7 +22,7 @@ We want to fix these before launch but can probably launch without them fixed.
 3. [High priority for both Consulting and Labs](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+-label%3A%22owner%3A+Quansight%22+label%3A%22priority%3A+high+%F0%9F%8C%8B%22+label%3A%22LLC+%F0%9F%A4%9D%22+label%3A%22labs+%F0%9F%94%AD%22+). -label:"owner: Quansight" label:"priority: high 🌋" label:"LLC 🤝" label:"labs 🔭" 
 4. [High priority for either](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+high+%F0%9F%8C%8B%22+-label%3A%22owner%3A+Quansight%22+). -label:"owner: Quansight" label:"priority: high 🌋" 
 5. [Medium priority for both](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+medium+%E2%9B%B0%22+label%3A%22LLC+%F0%9F%A4%9D%22+label%3A%22labs+%F0%9F%94%AD%22+-label%3A%22owner%3A+Quansight%22+). -label:"owner: Quansight" label:"priority: medium ⛰" label:"LLC 🤝" label:"labs 🔭" 
-6. [Medium priority for either](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+medium+%E2%9B%B0%22+label%3A%22owner%3A+Naturaily%22+). label:"owner: Naturaily" label:"priority: medium ⛰" 
+6. [Medium priority for either](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+medium+%E2%9B%B0%22+-label%3A%22owner%3A+Quansight%22+). -label:"owner: Quansight" label:"priority: medium ⛰" 
 
 ## Low priority = post launch
 
