@@ -12,14 +12,14 @@ There is a hierarchy of priorities for these issues, as follows, for Naturaily:
 
 Cannot launch website if these are not fixed.
 
-1. [Launch blocker for both Consulting and Labs](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22area%3A+launch+%F0%9F%9A%80%22+-label%3A%22owner%3A+Quansight%22+label%3A%22LLC+%F0%9F%A4%9D%22+label%3A%22labs+%F0%9F%94%AD%22+). This means the issue has the following labels: label:"area: launch 🚀" -label:"owner: Quansight" label:"LLC 🤝" label:"labs 🔭" 
-2. [Launch blocker for either Consulting or Labs](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22area%3A+launch+%F0%9F%9A%80%22+-label%3A%22owner%3A+Quansight%22+). This means the issue has the following labels: label:"area: launch 🚀" -label:"owner: Quansight" label:"LLC 🤝" label:"labs 🔭" 
+1. [Launch blocker for both Consulting and Labs](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22area%3A+launch+%F0%9F%9A%80%22+-label%3A%22owner%3A+Quansight%22+label%3A%22LLC+%F0%9F%A4%9D%22+label%3A%22labs+%F0%9F%94%AD%22+). This means the issue has the following filters applied: label:"area: launch 🚀" -label:"owner: Quansight" label:"LLC 🤝" label:"labs 🔭" 
+2. [Launch blocker for either Consulting or Labs](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22area%3A+launch+%F0%9F%9A%80%22+-label%3A%22owner%3A+Quansight%22+). Filters: labels: label:"area: launch 🚀" -label:"owner: Quansight" label:"LLC 🤝" label:"labs 🔭" 
 
 ## High and medium priority 
 
 We want to fix these before launch but can probably launch without them fixed.
 
-3. [High priority for both Consulting and Labs](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22owner%3A+Naturaily%22+label%3A%22priority%3A+high+%F0%9F%8C%8B%22+label%3A%22LLC+%F0%9F%A4%9D%22+label%3A%22labs+%F0%9F%94%AD%22). label:"owner: Naturaily" label:"priority: high 🌋" label:"LLC 🤝" label:"labs 🔭" 
+3. [High priority for both Consulting and Labs](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+-label%3A%22owner%3A+Quansight%22+label%3A%22priority%3A+high+%F0%9F%8C%8B%22+label%3A%22LLC+%F0%9F%A4%9D%22+label%3A%22labs+%F0%9F%94%AD%22+). -label:"owner: Quansight" label:"priority: high 🌋" label:"LLC 🤝" label:"labs 🔭" 
 4. [High priority for either](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+high+%F0%9F%8C%8B%22+label%3A%22owner%3A+Naturaily%22). label:"owner: Naturaily" label:"priority: high 🌋" 
 5. [Medium priority for both](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+medium+%E2%9B%B0%22+label%3A%22LLC+%F0%9F%A4%9D%22+label%3A%22labs+%F0%9F%94%AD%22+label%3A%22owner%3A+Naturaily%22). label:"owner: Naturaily"label:"priority: medium ⛰" label:"LLC 🤝" label:"labs 🔭" 
 6. [Medium priority for either](https://github.com/Quansight/Quansight-website/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+medium+%E2%9B%B0%22+label%3A%22owner%3A+Naturaily%22+). label:"owner: Naturaily" label:"priority: medium ⛰" 
