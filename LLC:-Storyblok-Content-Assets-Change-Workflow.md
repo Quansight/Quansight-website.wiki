@@ -19,10 +19,22 @@ For all content/assets changes/additions/removals to the LLC site, please follow
 
     a. Follow steps 2. and 3. above, but change the workflow stage to "Reviewing".
 
-    b. Follow steps 2. and 3. a second time, to change the workflow stage back to "Drafting".
+    b. Immediately follow steps 2. and 3. a second time, to change the workflow stage back to "Drafting".
 
     c. Wait 4-5 minutes for the Vercel build to complete, and then check the page you're working on at https://quansight-consulting-staging.vercel.app
 
 6. Repeat steps 4. and 5. as needed to finalize your changes.
 
+7. If your changes require review from someone else:
 
+    a. Follow steps 2. and 3. to change the workflow stage to "Reviewing".
+
+    b. Wait 4-5 minutes
+
+    c. Confirm that the build at https://quansight-consulting-staging.vercel.app reflects your changes.
+
+    d. Notify the person/people who need to review the changes to review them at https://quansight-consulting-staging.vercel.app.
+
+8. If needed, repeat steps 3. through 7. until the changes receive final approval.
+
+9. 
