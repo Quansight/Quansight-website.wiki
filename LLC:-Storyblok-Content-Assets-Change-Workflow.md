@@ -29,12 +29,36 @@ For all content/assets changes/additions/removals to the LLC site, please follow
 
     a. Follow steps 2. and 3. to change the workflow stage to "Reviewing".
 
-    b. Wait 4-5 minutes
+    b. Wait 4-5 minutes for the Vercel build to complete.
 
-    c. Confirm that the build at https://quansight-consulting-staging.vercel.app reflects your changes.
+    c. Confirm that the built site at https://quansight-consulting-staging.vercel.app reflects your changes.
 
     d. Notify the person/people who need to review the changes to review them at https://quansight-consulting-staging.vercel.app.
 
 8. If needed, repeat steps 3. through 7. until the changes receive final approval.
 
-9. 
+9. Follow steps 2. and 3. to change the workflow stage to "Ready to Publish".
+
+10. Click "Publish" to publish the changes within Storyblok.
+
+11. Wait 6-8 minutes, then check the built site at https://quansight-consulting.vercel.app (note the different URL here) to confirm that your changes appear and are correct.
+
+12. Edit the [LLC `CHANGELOG.md` file](https://github.com/Quansight/Quansight-website/blob/develop/apps/consulting/CHANGELOG.md) to add an entry for the Storyblok changes ***at the top of the file***, using the format:
+
+```
+{date}
+
+Via Storyblok:
+
+    - {item 1}
+
+    - {item 2}
+```
+
+13. Commit the changes to the `CHANGELOG.md` file ***in a new branch, and start a pull request***.
+
+![Github interface for committing changes and creating PR branch](https://user-images.githubusercontent.com/11325439/178071314-403f3fbe-8655-4d26-8244-1c09a41534c9.png)
+
+14. On the next page, click to create the pull request.
+
+15. Notify the development team (currently [@gabalafou](https://github.com/gabalafou)) that a Storyblok-only pull request is ready for merge. They will shepherd the pull request through a merge to `develop`, and then a merge to `main`, and will request your confirmation at multiple points that your changes have successfully built into the website. After the merge to `main`, the changes will be live on the publicly-viewable site at https://quansight.com.
