@@ -13,3 +13,16 @@ For all content/assets changes/additions/removals to the LLC site, please follow
 
 ![Storyblok edit pane dialog for changing workflow stage and assigning user(s)](https://user-images.githubusercontent.com/11325439/178062340-83a0cc42-8049-4989-a9f0-f51751861294.png)
 
+4. Make all of the desired changes to the page in Storyblok. Save your work as often as you like, but **do not** Publish. If you do accidentally click "Publish", Storyblok should complain about the workflow stage and refuse to carry out the publish action.
+
+5. If you should need to see what the fully rendered page looks like while you are working:
+
+    a. Follow steps 2. and 3. above, but change the workflow stage to "Reviewing".
+
+    b. Follow steps 2. and 3. a second time, to change the workflow stage back to "Drafting".
+
+    c. Wait 4-5 minutes for the Vercel build to complete, and then check the page you're working on at https://quansight-consulting-staging.vercel.app
+
+6. Repeat steps 4. and 5. as needed to finalize your changes.
+
+
