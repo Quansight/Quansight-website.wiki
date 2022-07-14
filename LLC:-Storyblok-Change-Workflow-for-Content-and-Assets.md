@@ -1,3 +1,9 @@
+# THIS PAGE IS OUTDATED
+
+Do not use; please wait for forthcoming future guidance as we work on a refined Storyblok/Vercel setup and workflow.
+
+----
+
 For all content/assets changes/additions/removals to the LLC site, please follow the workflow below.
 
 **NOTE:** This workflow is a work in progress, and will almost certainly change over time. Please check back here on a ~regular basis to ensure you are following the current best practices.
